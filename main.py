@@ -30,6 +30,11 @@ def main():
                 return
 
         updatable.update(dt)
+
+        for obj in asteroid:
+            if obj.collision(player):
+                print("Game over!")
+                return
         
         screen.fill("black")
         
