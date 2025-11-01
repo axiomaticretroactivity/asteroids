@@ -41,7 +41,7 @@ def main():
             
             for obj_shot in shots:
                 if obj.collision(obj_shot):
-                    obj.kill()
+                    obj.split()
                     obj_shot.kill()
         
         screen.fill("black")
